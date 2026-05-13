@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect } from "react";
 import "./App.css";
 
-const API_KEY = process.env.GROQ_API_KEY || "sk_ZfWH59Qvq1DLlaHLFKZ8WGdyb3FY8YuTFKd9mKYYcIJyQ4XHTUwg";
+const API_KEY = import.meta.env.VITE_GROQ_API_KEY || "sk_ZfWH59Qvq1DLlaHLFKZ8WGdyb3FY8YuTFKd9mKYYcIJyQ4XHTUwg";
 
 
 const SYSTEM_PROMPT = `You are SerenityAI, a compassionate and empathetic therapy assistant.
